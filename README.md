@@ -10,7 +10,7 @@ A fast, lightweight CLI-based **Hash Cracker** and **Multi-Encoder/Decoder** too
 ## 🚀 Installation
 ```bash
 git clone https://github.com/mcahtyt/xaniyse-crypto-tool
-cd xaniyse
+cd xaniyse-crypto-tool
 ```
 
 ## 🛠️ Usage
